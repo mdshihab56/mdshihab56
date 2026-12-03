@@ -1,171 +1,68 @@
-\<!-- ═══════════════════════════════════════════════ -->
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=mdshihab56"><img src="https://www.gitskins.com/api/section/hero?username=mdshihab56&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F86490994%3Fu%3D296c67520d40fdd5f552f4f39a00cf62c04523c2%26v%3D4" alt="mdshihab56 hero visual" /></a>
+</p>
 
-\<!--              SHIHAB SIKDER                     -->
+<p align="center"><b>Md Shihab Sikder</b> · Frontend or full-stack engineer<br/><sub>Hi, I'm Shihab! BSc in CSE student, passionate about ML, IOT, Electronics &amp; PCB Design. I build IoT hardware &amp; explore tech innovations. Always learning.</sub></p>
 
-\<!--           GITHUB PROFILE README                -->
+<p align="center"><a href="https://github.com/mdshihab56">GitHub</a></p>
 
-\<!-- ═══════════════════════════════════════════════ -->
+<details open>
+<summary><b>📌 Top projects</b></summary>
+<br/>
 
-\<div align="center">
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=mdshihab56&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F86490994%3Fu%3D296c67520d40fdd5f552f4f39a00cf62c04523c2%26v%3D4" alt="mdshihab56 projects visual" />
+</p>
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:080D1A,50:102A43,100:164E63&height=190&section=header&text=MD.%20SHIHAB%20SIKDER&fontSize=38&fontColor=E6F6FF&fontAlignY=43&desc=ENGINEERING%20%7C%20MACHINE%20LEARNING%20%7C%20RESEARCH&descSize=12&descAlignY=68&animation=fadeIn](https://capsule-render.vercel.app/api?type=rect\&color=0:080D1A,50:102A43,100:164E63\&height=190\&section=header\&text=MD.%20SHIHAB%20SIKDER\&fontSize=38\&fontColor=E6F6FF\&fontAlignY=43\&desc=ENGINEERING%20%7C%20MACHINE%20LEARNING%20%7C%20RESEARCH\&descSize=12\&descAlignY=68\&animation=fadeIn)" width="100%"/>
+- [blood-cell-classification-using-cnn-deep-learning](https://github.com/mdshihab56/blood-cell-classification-using-cnn-deep-learning) · ★ 0 — A practical Deep Learning laboratory for CNNs and Computer Vision - exploring image classification, 
+- [neurosense-cognitive-environment-mapping-framework-iot-edge-data-ingestion-ann-analysis](https://github.com/mdshihab56/neurosense-cognitive-environment-mapping-framework-iot-edge-data-ingestion-ann-analysis) · ★ 0 — An end-to-end Smart Environmental Cognitive Assessment System tracking ambient atmospheric metrics v
+- [Therma-Sense-IoT-Edge-Computing-Machine-Learning-Microclimate-Intelligence-Framework](https://github.com/mdshihab56/Therma-Sense-IoT-Edge-Computing-Machine-Learning-Microclimate-Intelligence-Framework) · ★ 0 — An end-to-end IoT edge-computing and machine learning pipeline that ingests indoor microclimatic tel
+- [PigmentIQ-Pro-Artisan-Studio-Color-Palette-Workbench](https://github.com/mdshihab56/PigmentIQ-Pro-Artisan-Studio-Color-Palette-Workbench) · ★ 0 — An interactive color exploration studio for artists, featuring paint brand references, Mont Marte St
+- [NodeMCU-open-source-IoT-Plant-Environment-Management-System-with-Web-Android-Desktop-interfaces.](https://github.com/mdshihab56/NodeMCU-open-source-IoT-Plant-Environment-Management-System-with-Web-Android-Desktop-interfaces.) · ★ 0 — Open-source ESP8266 Node MCU V3-based IoT Plant Environment Management System featuring secure Web, 
+- [RealTime-IoT-Weather-Station-Using-ESP8266-Node-Micro-Controller-V3-using-API](https://github.com/mdshihab56/RealTime-IoT-Weather-Station-Using-ESP8266-Node-Micro-Controller-V3-using-API) · ★ 0 — ESP8266 NodeMCU WiFi Weather Station with 20x4 I2C LCD display, real-time weather monitoring, AQI tr
 
-\<a href="[https://github.com/mdshihab56](https://github.com/mdshihab56)">
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Computer+Science+%26+Engineering+Student;Machine+Learning+%26+Deep+Learning;IoT+%26+Embedded+Systems+Enthusiast;Building+Ideas+Into+Reality](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=19\&duration=3000\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=650\&lines=Computer+Science+%26+Engineering+Student;Machine+Learning+%26+Deep+Learning;IoT+%26+Embedded+Systems+Enthusiast;Building+Ideas+Into+Reality)." alt="Typing SVG"/>
-\</a>
+</details>
 
-**Dhaka, Bangladesh 🇧🇩**
+<details>
+<summary><b>🧰 Stack</b></summary>
+<br/>
 
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=mdshihab56&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F86490994%3Fu%3D296c67520d40fdd5f552f4f39a00cf62c04523c2%26v%3D4" alt="mdshihab56 stack visual" />
+</p>
 
-\
+</details>
 
+<details>
+<summary><b>📊 By the numbers</b></summary>
+<br/>
 
-\</div>
+<b>13</b> public repositories, <b>0</b> stars, <b>191</b> contributions in the last year, a longest streak of <b>16</b> days and <b>3</b> followers.
 
----
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=mdshihab56&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F86490994%3Fu%3D296c67520d40fdd5f552f4f39a00cf62c04523c2%26v%3D4" alt="mdshihab56 stats visual" />
+</p>
 
-## `01` / ABOUT ME
+</details>
 
-I'm **Md. Shihab Sikder**, a final-year B.Sc. student in Computer Science & Engineering at Daffodil Institute of IT.
+<details>
+<summary><b>🟩 Activity</b></summary>
+<br/>
 
-An enthusiastic technology explorer interested in the intersection of intelligent computing, software engineering, data science, and electronics.
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=mdshihab56&theme=neon" alt="mdshihab56 contribution activity" />
+</p>
 
-- 🤖 Exploring Machine Learning, Deep Learning & Neural Networks.
-- 📊 Working with Data Science and Data Visualization.
-- 🐍 Building applications with Python and Django.
-- 🔌 Experimenting with IoT, Microcontrollers & Embedded Systems.
-- 📡 Interested in Amateur Radio and Electronic Communication.
-- 🔬 Exploring research-oriented engineering projects.
+</details>
 
-> I don't just want to use technology. I want to understand it, experiment with it, and build something meaningful with it.
+<details>
+<summary><b>👋 Say hello</b></summary>
+<br/>
 
-## `02` / TECHNICAL ARSENAL
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=mdshihab56&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F86490994%3Fu%3D296c67520d40fdd5f552f4f39a00cf62c04523c2%26v%3D4" alt="mdshihab56 social visual" />
+</p>
 
-**Languages & Development**
+</details>
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=python,java,django,html,css,js,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=python,java,django,html,css,js,git,github,vscode\&theme=dark)" />
-\</p>
-
-**Machine Learning & Data Science**
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=tensorflow,sklearn,numpy,opencv&theme=dark](https://skillicons.dev/icons?i=tensorflow,sklearn,numpy,opencv\&theme=dark)" />
-\</p>
-
-**Electronics & Embedded Systems**
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=arduino,raspberrypi&theme=dark](https://skillicons.dev/icons?i=arduino,raspberrypi\&theme=dark)" />
-\</p>
-
-## `03` / SELECTED PROJECTS
-
-\<table>
-\<tr>
-\<td width="50%" valign="top">
-
-### 🩸 Blood Cell Classification
-
-CNN-based image classification and computer vision experimentation using blood cell imagery.
-
-**Stack:** Python · TensorFlow · CNN · Colab
-
-\</td>
-\<td width="50%" valign="top">
-
-### 🧠 NeuroSense
-
-An environmental and cognitive assessment framework combining sensor-based data collection and ANN analysis.
-
-**Stack:** ESP32 · Python · Flask · ANN
-
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" valign="top">
-
-### 🌡️ Therma-Sense
-
-IoT edge-computing and machine learning framework for indoor microclimate intelligence.
-
-**Stack:** ESP8266 · Python · Scikit-learn
-
-\</td>
-\<td width="50%" valign="top">
-
-### 🎨 PigmentIQ Pro
-
-Interactive color exploration and paint palette workbench for creative experimentation.
-
-**Stack:** JavaScript · Color Science · UI
-
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" valign="top">
-
-### 🌱 IoT Plant Environment Management
-
-An ESP8266-based environment management system with web, Android and desktop interfaces.
-
-**Stack:** ESP8266 · C++ · IoT
-
-\</td> \<td width="50%" valign="top">
-
-### 🌦️ IoT Weather Station
-
-Real-time weather monitoring with API integration, LCD display and environmental information.
-
-**Stack:** ESP8266 · Weather API · C++
-
-\</td>
-\</tr>
-\</table>
-
-\<div align="center">
-
-
-
-\</div>
-
-## `04` / GITHUB ANALYTICS
-
-\<div align="center">
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=mdshihab56&show_icons=true&hide_border=true&bg_color=080D1A&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9&rank_icon=github](https://github-readme-stats.vercel.app/api?username=mdshihab56\&show_icons=true\&hide_border=true\&bg_color=080D1A\&title_color=38BDF8\&icon_color=38BDF8\&text_color=C9D1D9\&rank_icon=github)" />
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=mdshihab56&layout=compact&hide_border=true&bg_color=080D1A&title_color=38BDF8&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=mdshihab56\&layout=compact\&hide_border=true\&bg_color=080D1A\&title_color=38BDF8\&text_color=C9D1D9)" />
-
-\<img width="95%" src="[https://github-readme-streak-stats.herokuapp.com/?user=mdshihab56&theme=transparent&hide_border=true&background=080D1A&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8](https://github-readme-streak-stats.herokuapp.com/?user=mdshihab56\&theme=transparent\&hide_border=true\&background=080D1A\&ring=38BDF8\&fire=38BDF8\&currStreakLabel=38BDF8)" />
-
-\</div>
-
-## `05` / BEYOND THE TERMINAL
-
-📷 Photography & Visual Storytelling
-
-📚 Reading & Exploring Literature
-
-📻 Amateur Radio & Wireless Communication
-
-🔧 Electronics & PCB Design
-
-🔬 Research & Technical Experimentation
-
----
-
-\<div align="center">
-
-### CONNECT / COLLABORATE / CREATE
-
-**Have an interesting idea? Let's build something.**
-
-\
-
-
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:164E63,50:102A43,100:080D1A&height=90&section=footer&text=BUILD%20%E2%80%A2%20LEARN%20%E2%80%A2%20EXPERIMENT&fontSize=17&fontColor=E6F6FF&animation=fadeIn](https://capsule-render.vercel.app/api?type=rect\&color=0:164E63,50:102A43,100:080D1A\&height=90\&section=footer\&text=BUILD%20%E2%80%A2%20LEARN%20%E2%80%A2%20EXPERIMENT\&fontSize=17\&fontColor=E6F6FF\&animation=fadeIn)" width="100%"/>
-
-\<sub>Crafted with curiosity by Md. Shihab Sikder · © 2026\</sub>
-
-\</div>
+<p align="center"><sub>Md Shihab Sikder · Everything hub generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=mdshihab56">GitSkins</a></sub></p>
